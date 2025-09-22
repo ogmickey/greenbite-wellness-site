@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>GreenBite — Contact</title>
+  <link rel="stylesheet" href="css/Greenbite.css" />
+  <script src="js/contact.js" defer></script>
+</head>
+<body>
+
+  <!-- Header / Nav -->
+  <header>
+    <nav class="nav">
+      <a class="logo" href="index.html">GreenBite</a>
+      <button class="hamburger" id="hamburger" aria-label="menu">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="recipes.html">Recipes</a></li>
+        <li><a href="calculator.html">Calculator</a></li>
+        <li><a href="workout.html">Workouts</a></li>
+        <li><a href="mindfulness.html">Mindfulness</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="contact">
+      <h1 class="page-title">Contact & Feedback</h1>
+
+      <!-- Contact Form -->
+    <div class="contact-panel">
+    <div class="contact-grid">
+      <!-- Contact Form -->
+      <form id="contact-form" class="contact-form">
+        <h3>Send Us a Message</h3>
+        <label for="contact-name">Name</label>
+        <input type="text" id="contact-name" required>
+
+        <label for="contact-email">Email</label>
+        <input type="email" id="contact-email" required>
+
+        <label for="contact-message">Message</label>
+        <textarea id="contact-message" rows="5" required></textarea>
+
+        <button type="submit" class="btn">Submit</button>
+        <p id="contact-msg" class="muted"></p>
+      </form>
+
+      <!-- Map -->
+      <div class="contact-side">
+        <h3>Find Us</h3>
+        <iframe id="map-container" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3162.9200175669276!2d-122.08424958469372!3d37.422065979825566!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x808fb0b5cf1e9d15%3A0x4d93f1df8c6f5a77!2sGoogleplex!5e0!3m2!1sen!2sus!4v1600000000000!5m2!1sen!2sus"></iframe>
+      </div>
+
+      <!-- FAQ Accordion -->
+      <section class="faq">
+        <h3>Frequently Asked Questions</h3>
+
+        <button class="accordion">What is GreenBite?</button>
+        <div class="panel">
+          <p>GreenBite is a wellness brand focused on healthy meals, exercise, and mindfulness practices to help you live better.</p>
+        </div>
+
+        <button class="accordion">How can I subscribe to the newsletter?</button>
+        <div class="panel">
+          <p>You can subscribe at the bottom of any page — just enter your email and hit subscribe. Your email will be saved.</p>
+        </div>
+
+        <button class="accordion">Can I submit my own recipes?</button>
+        <div class="panel">
+          <p>Yes! Share your healthy recipes through the contact form above. We will review and may feature them on the Recipes page.</p>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="newsletter">
+      <h3>Join our newsletter</h3>
+      <form id="newsletter-form" class="newsletter-form">
+        <input id="newsletter-email" type="email" placeholder="you@domain.com" required />
+        <button type="submit">Subscribe</button>
+      </form>
+      <p id="newsletter-msg" class="muted"></p>
+    </div>
+    <p class="footer-links"><span id="year"></span> GreenBite — Balanced meals • Movement • Mindfulness</p>
+  </footer>
+</body>
+</html>

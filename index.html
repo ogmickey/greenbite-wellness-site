@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>GreenBite — Home</title>
+  <link rel="stylesheet" href="css/Greenbite.css" />
+  <script src="js/greenbite.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav">
+      <a class="logo" href="index.html">GreenBite</a>
+      <button class="hamburger" id="hamburger" aria-label="menu">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="recipes.html">Recipes</a></li>
+        <li><a href="calculator.html">Calculator</a></li>
+        <li><a href="workout.html">Workouts</a></li>
+        <li><a href="mindfulness.html">Mindfulness</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO with rotating slogans -->
+    <section class="hero">
+      <div class="hero-inner">
+        <h1 id="hero-slogan"></h1>
+        <p class="hero-sub">Small steps. Big vibes.</p>
+      </div>
+    </section>
+
+    <!-- Health tip of the day -->
+    <section class="content">
+      <h2>Health Tip of the Day</h2>
+      <div class="tip-card">
+        <p id="tip-of-day"></p>
+        <small id="tip-date"></small>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="newsletter">
+      <h3>Join our newsletter</h3>
+      <form id="newsletter-form" class="newsletter-form">
+        <input id="newsletter-email" type="email" placeholder="you@domain.com" required />
+        <button type="submit">Subscribe</button>
+      </form>
+      <p id="newsletter-msg" class="muted"></p>
+    </div>
+    <p class="footer-links"><span id="year"></span> GreenBite — Balanced meals • Movement • Mindfulness</p>
+  </footer>
+</body>
+</html>

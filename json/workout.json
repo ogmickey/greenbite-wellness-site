@@ -1,0 +1,52 @@
+{
+  "workouts": [
+    {
+      "bodyPart": "arms",
+      "equipment": "none",
+      "name": "Push-ups",
+      "reps": "3 sets of 12"
+    },
+    {
+      "bodyPart": "arms",
+      "equipment": "dumbbells",
+      "name": "Bicep Curls",
+      "reps": "3 sets of 10"
+    },
+    {
+      "bodyPart": "legs",
+      "equipment": "none",
+      "name": "Bodyweight Squats",
+      "reps": "3 sets of 15"
+    },
+    {
+      "bodyPart": "legs",
+      "equipment": "band",
+      "name": "Resistance Band Lunges",
+      "reps": "3 sets of 10 per leg"
+    },
+    {
+      "bodyPart": "core",
+      "equipment": "none",
+      "name": "Plank",
+      "reps": "3 x 30 sec"
+    },
+    {
+      "bodyPart": "core",
+      "equipment": "band",
+      "name": "Band Russian Twists",
+      "reps": "3 sets of 20"
+    },
+    {
+      "bodyPart": "fullbody",
+      "equipment": "dumbbells",
+      "name": "Dumbbell Thrusters",
+      "reps": "3 sets of 10"
+    },
+    {
+      "bodyPart": "fullbody",
+      "equipment": "none",
+      "name": "Burpees",
+      "reps": "3 sets of 12"
+    }
+  ]
+}

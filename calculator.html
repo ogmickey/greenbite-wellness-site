@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>GreenBite — Calculator</title>
+  <link rel="stylesheet" href="css/Greenbite.css" />
+  <script src="js/calculate.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav">
+      <a class="logo" href="index.html">GreenBite</a>
+      <button class="hamburger" id="hamburger" aria-label="menu">
+        <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="recipes.html">Recipes</a></li>
+        <li><a href="calculator.html">Calculator</a></li>
+        <li><a href="workout.html">Workouts</a></li>
+        <li><a href="mindfulness.html">Mindfulness</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+  <h1 class="page-title">Calorie & Nutrition Calculator</h1>
+  <section class="calc-panel">
+    <form id="calorie-form" class="calc-form">
+      <label>Age 
+        <input id="age" type="number" min="10" required />
+      </label>
+      <label>Gender
+        <select id="gender">
+          <option value="male">Male</option>
+          <option value="female">Female</option>
+        </select>
+      </label>
+      <label>Height (cm) 
+        <input id="height" type="number" min="50" required />
+      </label>
+      <label>Weight (kg) 
+        <input id="weight" type="number" min="20" step="0.1" required />
+      </label>
+      <label>Activity Level
+        <select id="activity">
+          <option value="1.2">Sedentary</option>
+          <option value="1.375">Lightly active</option>
+          <option value="1.55">Moderately active</option>
+          <option value="1.725">Very active</option>
+          <option value="1.9">Super active</option>
+        </select>
+      </label>
+      <button type="submit" class="btn">Calculate</button>
+    </form>
+
+    <div id="message-box" style="display:none; color:red; margin-top:10px;"></div>
+
+    <!-- Only ONE results container -->
+    <div id="calc-results" class="calc-results hidden" aria-live="polite">
+      <h3>Results</h3>
+      <p>BMR: <strong id="bmr-val">—</strong> kcal/day</p>
+      <p>TDEE: <strong id="tdee-val">—</strong> kcal/day</p>
+
+      <div class="macro-row">
+        <div class="macro">
+          <h4>Carbs</h4>
+          <div class="progress-bar-outer"><div id="carbs-bar" class="progress-bar"></div></div>
+          <p id="carbs-g">— g / day</p>
+        </div>
+        <div class="macro">
+          <h4>Protein</h4>
+          <div class="progress-bar-outer"><div id="protein-bar" class="progress-bar"></div></div>
+          <p id="protein-g">— g / day</p>
+        </div>
+        <div class="macro">
+          <h4>Fat</h4>
+          <div class="progress-bar-outer"><div id="fat-bar" class="progress-bar"></div></div>
+          <p id="fat-g">— g / day</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+
+  <footer class="site-footer">
+    <div class="newsletter">
+      <h3>Join our newsletter</h3>
+      <form id="newsletter-form" class="newsletter-form">
+        <input id="newsletter-email" type="email" placeholder="you@domain.com" required />
+        <button type="submit">Subscribe</button>
+      </form>
+      <p id="newsletter-msg" class="muted"></p>
+    </div>
+    <p class="footer-links"><span id="year"></span> GreenBite — Balanced meals • Movement • Mindfulness</p>
+  </footer>
+
+</body>
+</html>

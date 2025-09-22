@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>GreenBite — Recipe</title>
+  <link rel="stylesheet" href="css/Greenbite.css" />
+  <script src="js/greenbite.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav">
+      <a class="logo" href="index.html">GreenBite</a>
+      <button class="hamburger" id="hamburger" aria-label="menu">
+        <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="recipes.html">Recipes</a></li>
+        <li><a href="calculator.html">Calculator</a></li>
+        <li><a href="workout.html">Workouts</a></li>
+        <li><a href="mindfulness.html">Mindfulness</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+   <main>
+    <h1 class="page-title">Healthy Recipes</h1>
+
+    <section class="recipes-controls">
+      <input id="recipe-search" type="search" placeholder="Search recipe by name..." />
+      <select id="recipe-category">
+        <option value="all">All Categories</option>
+        <option value="breakfast">Breakfast</option>
+        <option value="lunch">Lunch</option>
+        <option value="dinner">Dinner</option>
+        <option value="snack">Snack</option>
+      </select>
+    </section>
+
+    <section id="recipes-grid" class="recipes-grid" aria-live="polite">
+      <!-- cards inserted via JS -->
+    </section>
+  </main>
+
+    <!-- modal -->
+  <div id="recipe-modal" class="modal">
+  <div class="modal-box">
+    <button id="close-modal" class="modal-close">&times;</button>
+    <div id="modal-content"></div>
+  </div>
+</div>
+
+  <footer class="site-footer">
+    <div class="newsletter">
+      <h3>Join our newsletter</h3>
+      <form id="newsletter-form" class="newsletter-form">
+        <input id="newsletter-email" type="email" placeholder="you@domain.com" required />
+        <button type="submit">Subscribe</button>
+      </form>
+      <p id="newsletter-msg" class="muted"></p>
+    </div>
+    <p class="footer-links"><span id="year"></span> GreenBite — Balanced meals • Movement • Mindfulness</p>
+  </footer>
+
+</body>
+</html>

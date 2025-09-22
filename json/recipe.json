@@ -1,0 +1,49 @@
+[
+  {
+    "id": "r1",
+    "title": "Avocado Toast",
+    "category": "breakfast",
+    "img": "images/avocadotoast.jpeg",
+    "description": "Healthy toast with avocado, lemon, and seeds.",
+    "ingredients": ["2 slices bread", "1 avocado", "Lemon juice", "Salt & pepper"],
+    "steps": ["Toast bread", "Mash avocado", "Spread & serve"],
+    "nutrition": { "calories": 250, "protein": 5, "fat": 10, "carbs": 28 }
+  },
+  {
+    "id": "r2",
+    "title": "Salad",
+    "category": "lunch",
+    "img": "images/salad.jpeg",
+    "description": "Refreshing salad with quinoa and veggies.",
+    "ingredients": ["1 cup quinoa", "Cucumber", "Tomato", "Olive oil", "Lemon"],
+    "steps": ["Cook quinoa", "Chop veggies", "Mix & serve"],
+    "nutrition": { "calories": 320, "protein": 8, "fat": 12, "carbs": 35 }
+  },
+  {
+    "id": "r3",
+    "title": "Stir Fry Veggies",
+    "category": "dinner",
+    "img": "images/stirfry.jpeg",
+    "description": "Colorful veggies sautéed with garlic sauce.",
+    "ingredients": ["Mixed veggies", "Garlic", "Soy sauce", "Tofu (optional)"],
+    "steps": ["Sauté garlic", "Add veggies", "Add sauce"],
+    "nutrition": { "calories": 290, "protein": 6, "fat": 8, "carbs": 40 }
+  },
+  {
+    "id": "r4",
+    "title": "Fruit Smoothie",
+    "category": "snack",
+    "img": "images/smoothie.jpeg",
+    "description": "A quick fruit smoothie with banana and berries.",
+    "ingredients": ["1 banana", "Berries", "Yogurt", "Honey (optional)"],
+    "steps": ["Blend all ingredients", "Serve chilled"],
+    "nutrition": { "calories": 180, "protein": 4, "fat": 2, "carbs": 35 }
+  }
+
+
+]
+
+
+
+
+

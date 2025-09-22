@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>GreenBite — Mindfulness</title>
+  <link rel="stylesheet" href="css/Greenbite.css" />
+  <script src="js/greenbite.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav">
+      <a class="logo" href="index.html">GreenBite</a>
+      <button class="hamburger" id="hamburger" aria-label="menu">
+        <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="recipes.html">Recipes</a></li>
+        <li><a href="calculator.html">Calculator</a></li>
+        <li><a href="workout.html">Workouts</a></li>
+        <li><a href="mindfulness.html">Mindfulness</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <h1 class="page-title">Mindfulness</h1>
+
+    <section class="breathing-section">
+      <h3>Guided Breathing</h3>
+      <div class="breathing-circle" id="breath-circle" aria-hidden="true"></div>
+      <div class="breath-controls">
+        <label>Cycle length:
+          <select id="breath-length">
+            <option value="4">4s inhale / 4s hold / 4s exhale</option>
+            <option value="5" selected>5s inhale / 5s hold / 5s exhale</option>
+            <option value="6">6s inhale / 6s hold / 6s exhale</option>
+          </select>
+        </label>
+        <button id="start-breath" class="btn">Start</button>
+        <button id="stop-breath" class="btn muted">Stop</button>
+      </div>
+    </section>
+
+    <section class="timer-section">
+      <h3>Meditation Timer</h3>
+      <div class="timer-display" id="meditation-display">10:00</div>
+      <div class="timer-controls">
+        <input id="med-min" type="number" min="1" value="10" /> minutes
+        <button id="start-meditation" class="btn">Start</button>
+        <button id="reset-meditation" class="btn muted">Reset</button>
+      </div>
+      <p id="med-msg" class="muted"></p>
+    </section>
+
+    <section class="ambient-section">
+      <h3>Ambient Sounds</h3>
+      <audio id="ambient-audio" loop>
+        <source src="sounds/mindfulness.mp3" type="audio/mp3"/>
+      </audio>
+      <div class="ambient-controls">
+        <button id="toggle-ambient" class="btn">Play Ambient</button>
+        <button id="mute-ambient" class="btn muted">Mute</button>
+      </div>
+      <p id="ambient-status" class="muted"></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="newsletter">
+      <h3>Join our newsletter</h3>
+      <form id="newsletter-form" class="newsletter-form">
+        <input id="newsletter-email" type="email" placeholder="enter your email" required />
+        <button type="submit">Subscribe</button>
+      </form>
+      <p id="newsletter-msg" class="muted"></p>
+    </div>
+    <p class="footer-links"><span id="year"></span> GreenBite — Balanced meals • Movement • Mindfulness</p>
+  </footer>
+
+</body>
+</html>
